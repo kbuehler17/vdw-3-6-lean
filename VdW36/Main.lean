@@ -1,9 +1,14 @@
-import VdW36.Base
-import VdW36.Root
-import VdW36.AP
+module
+
+public import VdW36.Base
+public import VdW36.Root
+public import VdW36.AP
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Order.ConditionallyCompleteLattice.Basic
 import Mathlib.Data.Nat.Lattice
+
+@[expose] public section
+
 
 open Set
 
@@ -158,7 +163,7 @@ theorem lower (N : ℕ) (hN : N < 32) : N ∉ mixedMonoAPGuaranteeSet 3 6 := by
     apply noBlue a (by omega) d (by omega) (by omega) hd (by omega)
     exact ⟨e0.2.2, e1.2.2, e2.2.2, e3.2.2, e4.2.2, e5.2.2⟩
 
-theorem W_3_6 : W 3 6 = 32 := by
+theorem W_3_6_aux : W 3 6 = 32 := by
   have hne : (mixedMonoAPGuaranteeSet 3 6).Nonempty := ⟨32, upper⟩
   unfold W
   apply le_antisymm (Nat.sInf_le upper)
@@ -167,4 +172,3 @@ theorem W_3_6 : W 3 6 = 32 := by
   exact lower _ hlt (Nat.sInf_mem hne)
 
 end Green14
-#print axioms Green14.W_3_6

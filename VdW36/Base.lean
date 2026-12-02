@@ -1,5 +1,9 @@
-import Mathlib.Data.Nat.Bitwise
-import Mathlib.Tactic.Common
+module
+
+public import Mathlib.Data.Nat.Bitwise
+public import Mathlib.Tactic.Common
+
+@[expose] public section
 
 namespace VdW36
 

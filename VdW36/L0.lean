@@ -1,4 +1,9 @@
-import VdW36.Base
+module
+
+public import VdW36.Base
+
+@[expose] public section
+
 namespace VdW36
 theorem leaf0 : refute 28 4 4 = true := by decide +kernel
 theorem leaf1 : refute 27 12 5 = true := by decide +kernel

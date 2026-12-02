@@ -1,1 +1,3 @@
-import VdW36.Link
+module
+
+public import VdW36.Main
