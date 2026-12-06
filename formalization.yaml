@@ -25,7 +25,7 @@ sources:
       - "Vasek Chvatal"
     type: "article"
     id: "Combinatorial Structures and Their Applications (Gordon and Breach, 1970), 31-33"
-    relationship: "background"
+    relationship: "independently-proves"
     note: >-
       The value w(2;3,6) = 32 is a known result, credited to Chvatal 1970 in the standard tables
       of van der Waerden numbers. The original paper was not read for this project. This project
